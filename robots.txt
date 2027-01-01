@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://ranvirsidhu68-ship-it.github.io/filmhub-new/sitemap.xml
